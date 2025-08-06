@@ -1,0 +1,24 @@
+{
+    "Games": [
+        "game",
+        "steam",
+        "play",
+        "test"
+    ],
+    "Development": [
+        "code",
+        "editor",
+        "vscode",
+        "intellij"
+    ],
+    "Utilities": [
+        "setup",
+        "tool",
+        "utility"
+    ],
+    "Media": [
+        "music",
+        "video",
+        "player"
+    ]
+}
