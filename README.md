@@ -99,7 +99,7 @@ java AppScanner
 ---
 
 ## 👥 Authors
-- Nandini  & Team
+- Divya  & Team
 - IBM Hackathon Round 2 Submission
 
 ## 📃 License
